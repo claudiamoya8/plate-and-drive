@@ -4,7 +4,7 @@ Final project for **Computer Vision I** (3rd year, Mathematical Engineering, Uni
 
 The idea: you unlock your car by showing the webcam its license plate, one printed card per digit, and then you drive it around a race track by moving a steering wheel in front of the camera. The system has to run in real time and use only classical computer vision with OpenCV.
 
-> **Work in progress.** The whole system is built: the camera calibration, the shared camera module (`src/camera.py`), the security system, the steering wheel tracker, the game and the main program (`main.py`), also for two players. Each part has its own section below. We are now measuring the results for the report and preparing the demo video. We update this README as the project evolves.
+> **Demo video:** [watch it on Google Drive](https://drive.google.com/file/d/1k3qG7YGK594wb_VOQIaCL-0PUHSXpxUp/view?usp=drivesdk)
 
 **Key dates (group B):** idea approval on 20 November 2026; final delivery and presentation on 4 December 2026.
 
@@ -390,7 +390,7 @@ This is our initial split. We may change it along the way.
 - Nobody edits another module's files at the same time.
 - Small commits from both of us, with clear messages.
 - Code, comments, this README and commit messages are in English.
-- We don't upload the professors' PDFs and slides, the demo video (it will be linked here), `data/leaderboard.json` or `__pycache__`.
+- We don't upload the professors' PDFs and slides, the demo video (it is linked in [Demo](#demo)), `data/leaderboard.json` or `__pycache__`.
 
 ## Deliverables
 
@@ -401,7 +401,7 @@ This is our initial split. We may change it along the way.
 
 ## Demo
 
-Video: *coming soon*.
+Video: [demo on Google Drive](https://drive.google.com/file/d/1k3qG7YGK594wb_VOQIaCL-0PUHSXpxUp/view?usp=drivesdk).
 
 ## Authors
 
